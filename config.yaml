@@ -1,0 +1,99 @@
+theme: "starter-hugo-academic"
+# Configuration of Hugo
+# Guide: https://wowchemy.com/docs/getting-started/
+# Hugo Documentation: https://gohugo.io/getting-started/configuration/#all-configuration-settings
+# This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
+
+
+###NOTE TO ME ABOUT PUBLISHING WEBSITE:
+### FOLLOW DIRECTIONS FOR PUBLISHING ON MATTEO COURTWOOD GITHUB SITE
+### IN TERMINAL EVERYTHING SHOULD WORK EXCEPT LAST STEP
+##CREATE FAKE REPOSITORY AND LOOK AT QUICK SETUP INSTRUCTIONS FOR PUSH AN EXISTING REPOSITORY
+## BE SURE TO MAKE GIT REMOTE ORIGIN https://github.com/jwatling/jwatling.github.io.git
+## USE LAST TWO LINES GIT BRANCH AND GIT PUSH AND IT SHOULD WORK.
+
+#In terminal, cd to the website folder then: cd /Users/administrator/Documents/Website_2021
+# git init
+# git add .
+# git commit -m "update website"
+# git remote add origin https://github.com/jwatling/jwatling.github.io.git
+# git branch -M main
+# git push -u origin main
+
+
+
+##REMEMBER TO USE blogdown::hugo_build() to update public folder before pushing to github
+
+
+title: James Watling # Website name
+baseurl: "https://jwatling.github.io/" # Website URL
+copyright: '' # Footer text, e.g. '© {year} Me'
+
+############################
+## LANGUAGE
+############################
+
+defaultContentLanguage: en
+hasCJKLanguage: false
+defaultContentLanguageInSubdir: false
+removePathAccents: true
+
+############################
+## MODULES
+############################
+
+module:
+  imports:
+    - path: github.com/wowchemy/wowchemy-hugo-modules/wowchemy-cms
+    - path: github.com/wowchemy/wowchemy-hugo-modules/wowchemy
+
+############################
+## ADVANCED
+############################
+
+enableGitInfo: false
+summaryLength: 30
+paginate: 10
+enableEmoji: true
+enableRobotsTXT: true
+footnotereturnlinkcontents: <sup>^</sup>
+ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
+permalinks:
+  event: '/talk/:slug/'
+  authors: '/author/:slug/'
+  tags: '/tag/:slug/'
+  categories: '/category/:slug/'
+  publication_types: '/publication-type/:slug/'
+disableAliases: true
+outputs:
+  home: [HTML, RSS, JSON, WebAppManifest, headers, redirects]
+  section: [HTML, RSS]
+markup:
+  defaultMarkdownHandler: goldmark
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    codeFences: false
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
+imaging:
+  resampleFilter: lanczos
+  quality: 75
+  anchor: smart
+timeout: 600000
+taxonomies:
+  tag: tags
+  category: categories
+  publication_type: publication_types
+  author: authors
+related:
+  threshold: 80
+  includeNewer: true
+  toLower: true
+  indices:
+    - name: tags
+      weight: 100
+    - name: categories
+      weight: 70
