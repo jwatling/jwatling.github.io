@@ -21,7 +21,7 @@ twitter: ''
 # Contact (edit or remove options as required)
 
 email: jwatling@jcu.edu
-phone: 305 790 7472
+phone: 216 397 6208
 address:
   street: 1 John Carroll Boulevard
   city: University Heights
@@ -38,10 +38,10 @@ office_hours: ""
 appointment_url: ""
 
 contact_links:
-  - icon: twitter
-    icon_pack: fab
-    name: DM Me
-    link: 'https://twitter.com/jameswatlinglab'
+  #- icon: twitter
+  #  icon_pack: fab
+   # name: DM Me
+   # link: 'https://twitter.com/jameswatlinglab'
 
 
 # Site header
@@ -136,7 +136,7 @@ map:
   api_key: ''
   zoom: 15
 marketing:
-  google_analytics: ''
+  google_analytics: 'G-PM68ZXX27B'
   google_tag_manager: ''
   google_site_verification: ''
   baidu_site_verification: ''

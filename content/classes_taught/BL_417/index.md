@@ -8,7 +8,7 @@ image:
 summary: Teaching statement
 tags:
 - GIS
-title: Introduction to GIS
+title: Introduction to GIS (BL 4170/4175)
 url_code: ""
 url_pdf: ""
 url_slides: ""

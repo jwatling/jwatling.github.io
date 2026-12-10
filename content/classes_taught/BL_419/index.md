@@ -8,7 +8,7 @@ image:
 summary: Teaching statement
 tags:
 - Con Bio
-title: Conservation Biology
+title: Conservation Biology (BL 4190)
 url_code: ""
 url_pdf: ""
 url_slides: ""

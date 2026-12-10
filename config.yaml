@@ -12,7 +12,9 @@ theme: "starter-hugo-academic"
 ## BE SURE TO MAKE GIT REMOTE ORIGIN https://github.com/jwatling/jwatling.github.io.git
 ## USE LAST TWO LINES GIT BRANCH AND GIT PUSH AND IT SHOULD WORK.
 
-#In terminal, cd to the website folder then: cd /Users/administrator/Documents/Website_2021
+##REMEMBER TO USE blogdown::hugo_build() to update public folder before pushing to github
+
+#In terminal, cd to the website folder then: cd /Users/administrator/Documents/Website_2021/public
 # git init
 # git add .
 # git commit -m "update website"
@@ -20,9 +22,12 @@ theme: "starter-hugo-academic"
 # git branch -M main
 # git push -u origin main
 
+#When prompted to add username and password, username: git, password: copied PAT token from Github profile (generate a new one if old is is expired)
+
+#All connections, including those for remote URLs, must be made as the "git" user. If you try to connect with your GitHub username, it will fail:
+#The next time you git fetch, git pull, or git push to the remote repository, you'll be asked for your GitHub username and password. When Git prompts you for your password, enter your personal access token (PAT) instead. Password-based authentication for Git has been removed, and using a PAT is more secure. For more information, see "Creating a personal access token."
 
 
-##REMEMBER TO USE blogdown::hugo_build() to update public folder before pushing to github
 
 
 title: James Watling # Website name
@@ -33,7 +38,8 @@ copyright: '' # Footer text, e.g. '© {year} Me'
 ## LANGUAGE
 ############################
 
-defaultContentLanguage: en
+#defaultContentLanguage: en
+locale: "en-us"
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
 removePathAccents: true
@@ -97,3 +103,6 @@ related:
       weight: 100
     - name: categories
       weight: 70
+security:
+  allowContent:
+    - '.*'

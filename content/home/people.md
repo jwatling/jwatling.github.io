@@ -2,7 +2,7 @@
 widget: people 
 headless: false 
 active: true
-weight: 20
+weight: 10
 
 
 title: People in the Lab
