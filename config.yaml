@@ -14,7 +14,7 @@ theme: "starter-hugo-academic"
 
 ##REMEMBER TO USE blogdown::hugo_build() to update public folder before pushing to github
 
-#In terminal, cd to the website folder then: cd /Users/jameswatling/Github website/Website_2026/public/
+#In terminal, cd to the website folder then: cd /Users/jameswatling/Github website/Website_2026/
 # git init
 # git add .
 # git commit -m "update website"
