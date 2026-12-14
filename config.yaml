@@ -33,6 +33,7 @@ theme: "starter-hugo-academic"
 title: James Watling # Website name
 baseurl: "https://jwatling.github.io/" # Website URL
 copyright: '' # Footer text, e.g. '© {year} Me'
+publishDir: docs
 
 ############################
 ## LANGUAGE
@@ -106,3 +107,5 @@ related:
 security:
   allowContent:
     - '.*'
+    
+    
